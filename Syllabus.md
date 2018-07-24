@@ -10,24 +10,24 @@ Office Hours: Wednesdays 2-4 pm
 
 Office Location: Department Office
 
-##Course Description
+## Course Description
 
-##Course Goals
+## Course Goals
 
-##Learning Outcomes
+## Learning Outcomes
 
-##Course Materials
+## Course Materials
 
-##Software
+## Software
 
-##Expectations
+## Expectations
 
-##Attendance Policy
+## Attendance Policy
 
-##Grading Policy
+## Grading Policy
 
-##Academic Integrity Policy:
+## Academic Integrity Policy:
 
-##Course Outline
+## Course Outline
 
-###Week 1
+### Week 1
