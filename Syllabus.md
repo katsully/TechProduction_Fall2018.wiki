@@ -60,7 +60,7 @@ Students and all others who work with information, ideas, texts, images, music, 
 
 ## Course Outline
 
-### Week 1
+### Week 1 - Introduction
 
 Monday 8.27 - Introductions, Syllabus overview, discussion on project and teams, pick teams
 [Slides] (https://docs.google.com/presentation/d/19LN6zWp3OlReo3CAbkQr5LwWNJZLzizhFpDaoqx-joE/edit?usp=sharing)
@@ -82,11 +82,13 @@ Wednesday 9.12 - Present mood boards, sketches, etc to class, groups split and m
 ### Week 4
 
 Monday 9.17 - Madmapper - projecting onto props
+Asset team start working in Maya
+Avatar creation in MakeHuman
+Interaction team creates storyboard based on presentations and meetings
 
 ### Week 5
 
-Monday 9.24 - 3D Scanning and Photogrammetry, make our bodies into digital avatars!
-Asset team start working in Maya
+Monday 9.24 - (Everyone) 3D Scanning and Photogrammetry, make our bodies into digital avatars!
 
 Wednesday 9.26 - Finish post production on avatar, have the avatar perform with mixamo
 * https://www.mixamo.com/#/?page=1&type=Motion%2CMotionPack
@@ -94,7 +96,7 @@ Projection Mapping team try to project avatars on scrim or other materials
 
 ### Week 6
 
-Monday 10.1 - Avatar creation in MakeHuman
+Monday 10.1 - 
 Introduction to Motion Capture, look at CMU dataset, connect dataset to avatars in Unreal
 Asset team uploading 3D models by end of class
 Projection mapping team continues to experiment projecting avatars
@@ -110,16 +112,17 @@ Wednesday 10.10 - What is motion capture? Learn about the optitrack system. Prep
 
 ### Week 8 
 
-(tentative) Monday 10.15 - Go to NYU and record with the optitrack system
+(tentative) Monday 10.15 - (Everyone) Go to NYU and record with the optitrack system
 
 Wednesday 10.17 - Experiment with files from recording day, Interaction team learning about data manipulation in Max
 Asset team start importing assets into world
+Mocap teams learning about rigging and rigs action onto avatars in Unreal
 
 ### Week 9
 
 Monday 10.22 - Progress Update Presentations
 
-Wednesday 10.24 - Mocap team, record hands with perceptron neuron
+Wednesday 10.24 - 
 
 ### Week 10
 
@@ -135,21 +138,21 @@ Wednesday 11.7 -
 
 ### Week 12
 
-Monday 11.12 - 
+Monday 11.12 - Mocap team, record hands with perceptron neuron
 
-Wednesday 11.14 - 
+Wednesday 11.14 - Projection mapping team start to experiment with hanging projectors
 
 ### Week 13
 
-Monday 11.19 - 
+Monday 11.19 - Progress Update Presentations
 
-Wednesday 11.21 - 
+Wednesday 11.21 - Start integrating teams
 
 ### Week 14
 
-Monday 11.26 - Progress Update Presentations
+Monday 11.26 - Continue integrating teams
 
-Wednesday 11.28 - 
+Wednesday 11.28 - Final day to get all components of the show together
 
 ## Week 15
 
