@@ -81,32 +81,78 @@ Wednesday 9.12 - Present mood boards, sketches, etc to class, groups split and m
 
 ### Week 4
 
-Monday 9.17 - Kinectron: using the Kinect without code and online
+Monday 9.17 - Madmapper - projecting onto props
 
 ### Week 5
 
 Monday 9.24 - 3D Scanning and Photogrammetry, make our bodies into digital avatars!
+Asset team start working in Maya
 
 Wednesday 9.26 - Finish post production on avatar, have the avatar perform with mixamo
 * https://www.mixamo.com/#/?page=1&type=Motion%2CMotionPack
+Projection Mapping team try to project avatars on scrim or other materials
 
 ### Week 6
 
-Monday 10.1 - Introduction to Motion Capture, look at CMU dataset, connect dataset to avatars in Unreal
+Monday 10.1 - Avatar creation in MakeHuman
+Introduction to Motion Capture, look at CMU dataset, connect dataset to avatars in Unreal
+Asset team uploading 3D models by end of class
+Projection mapping team continues to experiment projecting avatars
 
-Wednesday 10.3 - Continue playing with CMU dataset and Unreal, learn about manipulating actions with Blueprints.
+Wednesday 10.3 - Continue playing with CMU dataset and Unreal
 What actions did you wish you have?
+Interaction team working with rigged avatars using Blueprints
+Asset team start world building
 
 ### Week 7 - Motion Capture with Optitrack
 
-Wednesday 10.10 - What is motion capture? Learn about the optitrack system
+Wednesday 10.10 - What is motion capture? Learn about the optitrack system. Prep for visit to motion capture studio
 
 ### Week 8 
 
 (tentative) Monday 10.15 - Go to NYU and record with the optitrack system
 
-Wednesday 10.17 - Experiment with files from recording day, learning about data manipulation in Max
+Wednesday 10.17 - Experiment with files from recording day, Interaction team learning about data manipulation in Max
+Asset team start importing assets into world
 
 ### Week 9
 
-Monday 10.22 - For the rest of class we will be working on the final production. 
+Monday 10.22 - Progress Update Presentations
+
+Wednesday 10.24 - Mocap team, record hands with perceptron neuron
+
+### Week 10
+
+Monday 10.29 - projection mapping team starts projecting onto surrounding surface areas
+
+Wednesday 10.31
+
+### Week 11
+
+Monday 11.5 - interaction team learns TouchOSC, starts making show control for the show
+
+Wednesday 11.7 - 
+
+### Week 12
+
+Monday 11.12 - 
+
+Wednesday 11.14 - 
+
+### Week 13
+
+Monday 11.19 - 
+
+Wednesday 11.21 - 
+
+### Week 14
+
+Monday 11.26 - Progress Update Presentations
+
+Wednesday 11.28 - 
+
+## Week 15
+
+Monday 12.3 - Rehearse Final project
+
+Wednesday 12.5 - Rehearse Final project
