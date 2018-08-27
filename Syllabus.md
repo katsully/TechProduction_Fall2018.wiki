@@ -6,39 +6,63 @@ Professors: Kat Sullivan
 
 Email: katsullivan@nyu.edu
 
-Office Hours: Wednesdays 2-4 pm
+Office Hours: Wednesdays 4:30-6 pm
 
 Office Location: Department Office
 
 ## Course Description
-This course will cover a variety of ways to capture and manipulate motion. 
+In this course students will work together in small R&D teams to learn and troubleshoot a pipeline for a brand new interactive piece, The Disaster Dinner Party. The audience will be invited to join a dinner party where fights, broken dishes, and failed recipes ruin the night. Students will become familiar with Unreal 4, Maya, Make Human, Motion Capture techniques, Max/MSP, Syphon and Mad Mapper.
 
 ## Course Goals
+To give students an introduction to:
+
+* Unreal, Maya, Madmapper, and Max
+* blendshapes, audio driven augmentation and projection mapping techniques
+* collaboration between people with different skills and backgrounds 
+* design & development pipeline for motion capture, projection mapping, and interactive design
 
 ## Learning Outcomes
+* learn how to communicate and collobrorate with the different R&D teams
+* explore different methods of interdisciplinary collaboration in order to function as part of a team
+* understand and employ different troubleshooting techniques to solve design challenges
+
 
 ## Course Materials
+* GitHub
+* Slack
+* Flash drive & other portable drives or GoogleDrive
+* Readings (will be supplied for you as downloadable PDFs or links)
+* Sketch Book
 
 ## Software
 * [Git](www.git.com)
 * [Max MSP](https://cycling74.com/downloads)
-* [Kinectron](https://kinectron.github.io/docs/server.html)
 * [Unreal](https://www.unrealengine.com/en-US/what-is-unreal-engine-4)
+* [Make Human] (http://www.makehumancommunity.org/)
+* [Maya] (https://www.autodesk.com/products/maya/overview)
 
 ## Expectations
+* Spend at least 2-4 additional hours a week (outside of class) on tutorials & production
+* Use Slack for communication with team
+* Arrive on time and attend all classes
+* Present in-progress and final work to your peers for critique
+* Participate in group critiques
+* Back-up work every week both offline & online
 
 ## Attendance Policy
+Attendance is required for every class. All graded work is done collaboratively in a lab environment, and everyone’s objectives are interdependent. If you miss class consistently, you will not be able to follow along or pass this class. Presence and participation are essential to the objectives of this R&D process. The project we are incubating in highly sequential; components build off each other.
 
 ## Grading Policy
+You’re ability to learn, recreate & trouble shoot each phase of the pipeline will determine your teams’ grade.
 
 ## Academic Integrity Policy:
+Students and all others who work with information, ideas, texts, images, music, inventions, and other intellectual property owe their audience and sources accuracy and honesty in using, crediting, and citing sources. As a community of intellectual and professional workers, the College recognizes its responsibility for providing instruction in information literacy and academic integrity, offering models of good practice, and responding vigilantly and appropriately to infractions of academic integrity. Accordingly, academic dishonesty is prohibited in The City University of New York and at New York City College of Technology and is punishable by penalties, including failing grades, suspension, and expulsion. The complete text of the College policy on Academic Integrity may be found in the catalogue.
 
 ## Course Outline
 
 ### Week 1
 
-Monday 8.27 - Overview of the class, examples of various artists and companies using different motion capture techniques, workshop analog capture with projector and camera
-* [BridgemanPacker](https://www.bridgmanpacker.org/)
+Monday 8.27 - 
 
 Wednesday 8.29 - Take recordings from last class and look at motion manipulation using Max/Jitter, will be presenting work in two weeks (9/12)
 
