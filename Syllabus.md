@@ -62,17 +62,22 @@ Students and all others who work with information, ideas, texts, images, music, 
 
 ### Week 1
 
-Monday 8.27 - 
+Monday 8.27 - Introductions, Syllabus overview, discussion on project and teams, pick teams
+[Slides] (https://docs.google.com/presentation/d/19LN6zWp3OlReo3CAbkQr5LwWNJZLzizhFpDaoqx-joE/edit?usp=sharing)
 
-Wednesday 8.29 - Take recordings from last class and look at motion manipulation using Max/Jitter, will be presenting work in two weeks (9/12)
+Wednesday 8.29 - Meet with teams, begin brainstorming design ideas
+Interaction Team - develop scripts with built in parts for live interaction
+Asset Team - start sketching assets and scenes for the dinner party
+Projection Team - sketch what the physical room will look like, table, chairs, dishes, etc
+Avatar Team - start sketching avatars (use can use Pintrest or Mixamo as well)
 
 ### Week 2
 
-Wednesday 9.5 - Continue working on jitter, learn about how to set full screen, record, how to 'vj' in Jitter
+Wednesday 9.5 - Continue brainstorming, be prepared to present ideas next class!
 
 ### Week 3
 
-Wednesday 9.12 - Showings! Present your Jitter project. Can have a live component or be a stand alone video.
+Wednesday 9.12 - Present mood boards, sketches, etc to class, groups split and meet with each other
 
 ### Week 4
 
