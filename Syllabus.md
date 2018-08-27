@@ -38,8 +38,8 @@ To give students an introduction to:
 * [Git](www.git.com)
 * [Max MSP](https://cycling74.com/downloads)
 * [Unreal](https://www.unrealengine.com/en-US/what-is-unreal-engine-4)
-* [Make Human] (http://www.makehumancommunity.org/)
-* [Maya] (https://www.autodesk.com/products/maya/overview)
+* [Make Human](http://www.makehumancommunity.org/)
+* [Maya](https://www.autodesk.com/products/maya/overview)
 
 ## Expectations
 * Spend at least 2-4 additional hours a week (outside of class) on tutorials & production
