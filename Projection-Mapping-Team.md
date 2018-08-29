@@ -1,4 +1,8 @@
 ## Team Members
+* Maci
+* Fane
+* Zhong
+* Raihan
 
 ## Objective
 * Decide how to set up the dinner table. What props will be used?
