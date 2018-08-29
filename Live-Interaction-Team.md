@@ -1,4 +1,7 @@
 ## Team Members
+* Ryan
+* Dillon
+* Jose
 
 ## Objectives
 * This team is in charge of turning everything into a production
