@@ -1,4 +1,8 @@
 ## Team Members
+* Wei Xian
+* David
+* Alex
+* Richard
 
 ## Objective
 * Design and model all assets needed for the world
