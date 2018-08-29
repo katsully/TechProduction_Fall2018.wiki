@@ -1,7 +1,7 @@
 ## Team Members
 * Maci
 * Fane
-* Zhong
+* David
 * Raihan
 
 ## Objective
