@@ -67,9 +67,9 @@ Monday 8.27 - Introductions, Syllabus overview, discussion on project and teams,
 
 Wednesday 8.29 - Meet with teams, begin brainstorming design ideas
 <br>Interaction Team - develop scripts with built in parts for live interaction
-Asset Team - start sketching assets and scenes for the dinner party
-Projection Team - sketch what the physical room will look like, table, chairs, dishes, etc
-Avatar Team - start sketching avatars (use can use Pintrest or Mixamo as well)
+<br>Asset Team - start sketching assets and scenes for the dinner party
+<br>Projection Team - sketch what the physical room will look like, table, chairs, dishes, etc
+<br>Avatar Team - start sketching avatars (use can use Pintrest or Mixamo as well)
 
 ### Week 2
 
