@@ -1,6 +1,6 @@
 ## Team Members
 * Wei Xian
-* David
+* Zhong
 * Alex
 * Richard
 
