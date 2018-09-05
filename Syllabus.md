@@ -63,18 +63,18 @@ Students and all others who work with information, ideas, texts, images, music, 
 ### Week 1 - Introduction
 
 Monday 8.27 - Introductions, Syllabus overview, discussion on project and teams, pick teams
-[Slides](https://docs.google.com/presentation/d/19LN6zWp3OlReo3CAbkQr5LwWNJZLzizhFpDaoqx-joE/edit?usp=sharing)
+<br>[Slides](https://docs.google.com/presentation/d/19LN6zWp3OlReo3CAbkQr5LwWNJZLzizhFpDaoqx-joE/edit?usp=sharing)
 
 Wednesday 8.29 - Meet with teams, begin brainstorming design ideas
 <br>Interaction Team - develop scripts with built in parts for live interaction
 <br>Asset Team - start sketching assets and scenes for the dinner party
 <br>Projection Team - sketch what the physical room will look like, table, chairs, dishes, etc
 <br>Avatar Team - start sketching avatars (use can use Pintrest or Mixamo as well)
+<br>[Slides](https://docs.google.com/presentation/d/1nzUsxgwc8T3Wm-EWecKtNaBrk3Sa7QWZTh6Lg9whsqk/edit?usp=sharing)
 
 ### Week 2
 
 Wednesday 9.5 - Continue brainstorming, be prepared to present ideas next class!
-<br>[Slides](https://docs.google.com/presentation/d/1nzUsxgwc8T3Wm-EWecKtNaBrk3Sa7QWZTh6Lg9whsqk/edit?usp=sharing)
 
 ### Week 3
 
