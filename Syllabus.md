@@ -7,7 +7,7 @@ Professors: Kat Sullivan
 Email: katsullivan@nyu.edu
 
 Office Hours: Wednesdays 4:20-6 pm
-[https://calendar.google.com/calendar/selfsched?sstoken=UUMwZ2lnWGYxSDlUfGRlZmF1bHR8OTY1Mzk3NmEwNjk1MjE2MTVkYjQxOGI3NTQyMDk2NWE](Sign up here)
+[Sign up here](https://calendar.google.com/calendar/selfsched?sstoken=UUMwZ2lnWGYxSDlUfGRlZmF1bHR8OTY1Mzk3NmEwNjk1MjE2MTVkYjQxOGI3NTQyMDk2NWE)
 
 Office Location: Department Office
 
