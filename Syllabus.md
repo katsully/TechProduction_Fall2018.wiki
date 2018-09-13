@@ -80,6 +80,11 @@ Wednesday 9.5 - Continue brainstorming, be prepared to present ideas next class!
 ### Week 3
 
 Wednesday 9.12 - Present mood boards, sketches, etc to class, groups split and meet with each other
+[Dandy Punk](https://www.adandypunk.com/viddywell)
+[Murder on the Orient Express](https://www.youtube.com/watch?v=OejS7tab2v0)
+[Clue](https://www.youtube.com/watch?v=TpU_JngJ1EI)
+[And There Were None](https://www.youtube.com/watch?v=SrHXdZ-wgFw)
+[Gosford Park](https://www.youtube.com/watch?v=CjXdmXhwIQk)
 
 ### Week 4
 
