@@ -8,3 +8,6 @@
 * Will need to come up with a script
 * Adding Blueprints to Unreal to create interactive effects
 * Using OSC and Max patches to run the show live
+
+## Tutorials
+[UE4OSC](https://www.youtube.com/watch?v=GGGs-n-CKtY)
