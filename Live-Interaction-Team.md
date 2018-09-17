@@ -11,3 +11,4 @@
 
 ## Tutorials
 [UE4OSC](https://www.youtube.com/watch?v=GGGs-n-CKtY)
+[OSC Audio](https://www.youtube.com/watch?v=nrGZ_bIya-o&t=2174s) start at min 34
